@@ -1,0 +1,13 @@
+# Tells Command Center how to plug this module in.
+manifest_version = 1
+
+[module]
+id = "water"
+title = "Su Takibi"
+version = "0.1.0"
+
+[commands]
+panel = ["python", "main.py", "panel"]   # what the dashboard shows
+list = ["python", "main.py", "list"]     # rows, when pinned to a side column
+open = ["python", "main.py"]             # what Enter runs
+timeout = 5
